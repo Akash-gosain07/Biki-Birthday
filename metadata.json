@@ -1,0 +1,7 @@
+{
+  "name": "Biksit's Birthday Bash",
+  "description": "An immersive, animated birthday experience for Biksit featuring dynamic AI-generated greetings, music, and a digital gift card.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
